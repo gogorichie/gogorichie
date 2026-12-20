@@ -10,10 +10,10 @@
 
 # Recent Github Activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#22](https://github.com/gogorichie/committee-meeting-skill/issues/22) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
-2. ℹ️ Labeled issue [#19](https://github.com/gogorichie/committee-meeting-skill/issues/19) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
-3. ℹ️ Labeled issue [#16](https://github.com/gogorichie/committee-meeting-skill/issues/16) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
-4. ℹ️ Labeled issue [#13](https://github.com/gogorichie/committee-meeting-skill/issues/13) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
-5. ℹ️ Labeled issue [#10](https://github.com/gogorichie/committee-meeting-skill/issues/10) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+1. 💪 Opened PR [#37](https://github.com/gogorichie/committee-meeting-skill/pull/37) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+2. 🔒 Closed issue [#36](https://github.com/gogorichie/committee-meeting-skill/issues/36) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+3. 🔒 Closed issue [#25](https://github.com/gogorichie/committee-meeting-skill/issues/25) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+4. 🔒 Closed issue [#16](https://github.com/gogorichie/committee-meeting-skill/issues/16) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+5. 🎉 Merged PR [#34](https://github.com/gogorichie/committee-meeting-skill/pull/34) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
 <!--END_SECTION:activity-->
 
