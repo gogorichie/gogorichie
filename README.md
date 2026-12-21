@@ -10,10 +10,10 @@
 
 # Recent Github Activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#51](https://github.com/gogorichie/committee-meeting-skill/pull/51) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
-2. 💪 Opened PR [#51](https://github.com/gogorichie/committee-meeting-skill/pull/51) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
-3. 🔒 Closed issue [#32](https://github.com/gogorichie/committee-meeting-skill/issues/32) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
-4. 🎉 Merged PR [#50](https://github.com/gogorichie/committee-meeting-skill/pull/50) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
-5. 🔒 Closed issue [#31](https://github.com/gogorichie/committee-meeting-skill/issues/31) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+1. 🎉 Merged PR [#52](https://github.com/gogorichie/committee-meeting-skill/pull/52) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+2. ℹ️ Labeled PR [#52](https://github.com/gogorichie/committee-meeting-skill/pull/52) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+3. 💪 Opened PR [#52](https://github.com/gogorichie/committee-meeting-skill/pull/52) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+4. 🎉 Merged PR [#51](https://github.com/gogorichie/committee-meeting-skill/pull/51) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
+5. ℹ️ Labeled PR [#51](https://github.com/gogorichie/committee-meeting-skill/pull/51) in [gogorichie/committee-meeting-skill](https://github.com/gogorichie/committee-meeting-skill)
 <!--END_SECTION:activity-->
 
